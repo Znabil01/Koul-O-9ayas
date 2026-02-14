@@ -1,0 +1,10 @@
+{
+  "name": "Koul O'9ayas",
+  "short_description": "Coach Nutritionnel Marocain IA",
+  "description": "Application experte en nutrition utilisant l'intelligence artificielle pour analyser la cuisine marocaine. Suivi santé, gestion de l'hypertension et perte de poids.",
+  "version": "1.0.0",
+  "author": "Digit4U",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

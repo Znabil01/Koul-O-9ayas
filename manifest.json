@@ -1,0 +1,37 @@
+
+{
+  "name": "Koul O'9ayas - Coach Nutritionnel",
+  "short_name": "KoulO'9ayas",
+  "description": "Expert en nutrition IA pour la cuisine marocaine. Analysez vos repas instantanément.",
+  "start_url": ".",
+  "id": "/koul-o9ayas/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#059669",
+  "orientation": "portrait",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2917/2917995.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2917/2917995.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "categories": ["health", "lifestyle", "food"],
+  "screenshots": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2917/2917995.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Écran d'analyse principal"
+    }
+  ]
+}
