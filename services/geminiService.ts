@@ -7,7 +7,14 @@ export const analyzeMealImage = async (
   userProfile: UserProfile
 ): Promise<AnalysisResponse> => {
   // 1. Initialisation avec la clé d'environnement Vite
-  const genAI = new GoogleGenAI(import.meta.env.VITE_GEMINI_API_KEY);
+  const apiKey = import.meta.env.VITE_GEMINI_API_KEY;
+  
+  if (!apiKey) {
+    console.error("ERREUR : La clé API VITE_GEMINI_API_KEY est introuvable !");
+    throw new Error("Configuration manquante : Clé API non détectée.");
+  }
+
+  const genAI = new GoogleGenAI(apiKey);
 
   // 2. Configuration du modèle (Nom correct et Mode JSON)
   const model = genAI.getGenerativeModel({
